@@ -11,7 +11,9 @@ Here you'll find specific instructions to help you install and run Achilles on L
 Each Linux distro has different instructions for how to do this. 
  * For Centos: installing Java 6u45:
 http://www.if-not-true-then-false.com/2010/install-sun-oracle-java-jdk-jre-6-on-fedora-centos-red-hat-rhel/
- * For Ubuntu 14.04: http://ubuntuhandbook.org/index.php/2014/02/install-oracle-java-6-7-or-8-ubuntu-14-04/
+ * For Ubuntu 14.04 & 18.04:  
+   * Download  *jdk-6u45-linux-<system_architecture>.bin* from Oracle webpage https://www.oracle.com/technetwork/java/javase/downloads/java-archive-downloads-javase6-419409.html  
+   * Follow these instructions: http://ubuntuhandbook.org/index.php/2014/02/install-oracle-java-6-7-or-8-ubuntu-14-04/
  * {Other Linux users -- please add URL for installing Oracle/Sun java for your distro here}
  * After installation, run (from a shell):
 1.	sudo R CMD javareconf
