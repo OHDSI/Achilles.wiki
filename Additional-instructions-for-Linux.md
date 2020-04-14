@@ -21,8 +21,8 @@ http://www.if-not-true-then-false.com/2010/install-sun-oracle-java-jdk-jre-6-on-
 
 4.	Getting around installation issues with rJava. 
 Before loading from any of the github packages, execute the following command in R:
- * install.packages('rJava',' .libPath()[1], 'http://www.rforge.net/')
-There is a period in front of libPath()
+ * install.packages('rJava',' .libPaths()[1], 'http://www.rforge.net/')
+There is a period in front of libPaths()
  * From: http://stackoverflow.com/questions/13375636/install-rjava-on-centos (last posting by purnendumaity on December 30, 2012)
  * See also (for Ubuntu): http://stackoverflow.com/questions/3311940/r-rjava-package-install-failing
 
